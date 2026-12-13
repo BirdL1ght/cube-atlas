@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cube Atlas 魔方公式图鉴：三阶入门层先法、CFOP 全套 F2L / OLL / PLL，二阶层先法与面先法，每条公式配有彩色图解。">
+  <meta name="theme-color" content="#080d18">
+  <title>Cube Atlas · 魔方公式图鉴</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link rel="stylesheet" href="assets/css/modal.css?v=5">
+  <link rel="stylesheet" href="assets/css/timer.css?v=8">
+</head>
+<body>
+  <a class="skip-link" href="#library">跳到公式库</a>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#/" aria-label="Cube Atlas 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </span>
+      <span class="brand-text">
+        <strong>CUBE ATLAS</strong>
+        <small>魔方公式图鉴</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#/" data-nav="home" class="is-active">概览</a>
+      <a href="#/beginner" data-nav="beginner">三阶层先</a>
+      <a href="#/f2l" data-nav="f2l">CFOP</a>
+      <a href="#/c2layer" data-nav="c2layer">二阶</a>
+      <a href="#/cheatsheet" data-nav="cheatsheet">速查</a>
+      <a href="#/timer" data-nav="timer">测速</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-btn search-trigger" type="button" aria-label="搜索公式" title="搜索公式 (Ctrl K)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+        <span class="search-label">搜索</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"></path></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section class="view" id="view-home" data-view="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> CUBE ATLAS · 2026 EDITION</div>
+          <h1>把每一条公式<br><em>看懂</em>，再练快。</h1>
+          <p class="hero-lead">
+            三阶入门层先法、CFOP 全套 <strong>F2L / OLL / PLL</strong>，以及二阶层先与面先法。
+            150 张彩色图解，公式全部经过魔方引擎逐步校验。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/beginner">
+              从层先法开始
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+            <a class="btn btn-ghost" href="#/f2l">浏览 CFOP 全套</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>150</dt><dd>公式卡片</dd></div>
+            <div><dt>4</dt><dd>套复原方法</dd></div>
+            <div><dt>100<small>%</small></dt><dd>引擎校验</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="cube-scene">
+            <div class="cube">
+              <div class="cube-face face-front" data-face="F"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cube-face face-back" data-face="B"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cube-face face-right" data-face="R"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cube-face face-left" data-face="L"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cube-face face-top" data-face="U"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="cube-face face-bottom" data-face="D"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="hero-tag tag-a"><b>F2L</b><span>41 cases</span></div>
+          <div class="hero-tag tag-b"><b>OLL</b><span>57 cases</span></div>
+          <div class="hero-tag tag-c"><b>PLL</b><span>21 cases</span></div>
+        </div>
+      </div>
+
+      <section class="section-block" aria-labelledby="methods-title">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">METHODS</div>
+            <h2 id="methods-title">四条学习路线</h2>
+          </div>
+          <p>先建立完整复原的肌肉记忆，再逐步替换成更快的 CFOP 公式。</p>
+        </div>
+        <div class="method-grid" id="method-grid">
+      <a class="method-card" href="#/beginner" data-accent="gold">
+        <span class="method-icon"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="m3 12 9 5 9-5"></path><path d="m3 16 9 5 9-5"></path></svg></span>
+        <h3>入门层先法</h3>
+        <p>从底面十字到顶层归位，10 条公式完成第一次复原。</p>
+        <div class="method-foot">
+          <span class="method-count">10 条公式</span>
+          <span class="method-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </div>
+      </a>
+      <a class="method-card" href="#/f2l" data-accent="teal">
+        <span class="method-icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"></path></svg></span>
+        <h3>CFOP 全套</h3>
+        <p>41 条 F2L、57 条 OLL、21 条 PLL，按家族分组逐个击破。</p>
+        <div class="method-foot">
+          <span class="method-count">119 条公式</span>
+          <span class="method-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </div>
+      </a>
+      <a class="method-card" href="#/c2layer" data-accent="coral">
+        <span class="method-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></span>
+        <h3>二阶 · 层先法</h3>
+        <p>先完整还原一层，再做顶面 OLL 与顶层 PLL。</p>
+        <div class="method-foot">
+          <span class="method-count">09 条公式</span>
+          <span class="method-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </div>
+      </a>
+      <a class="method-card" href="#/c2face" data-accent="blue">
+        <span class="method-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.5 8.5c1.2 2 .9 4.6-.8 6.3-2.3 2.3-6.4 2.3-8.7 0"></path><path d="M4.5 15.5c-1.2-2-.9-4.6.8-6.3 2.3-2.3 6.4-2.3 8.7 0"></path></svg></span>
+        <h3>二阶 · 面先法</h3>
+        <p>先还原一个面，再同时处理上下两层朝向，最后 PBL。</p>
+        <div class="method-foot">
+          <span class="method-count">12 条公式</span>
+          <span class="method-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </div>
+      </a></div>
+      </section>
+
+      <section class="section-block notation-block" aria-labelledby="notation-title">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">NOTATION</div>
+            <h2 id="notation-title">公式记号，一分钟读懂</h2>
+          </div>
+          <p>所有卡片都使用标准 Singmaster 记号：<b>大写单层，小写双层，x / y / z 转体</b>。</p>
+        </div>
+        <div class="notation-grid">
+          <div class="notation-item">
+            <span class="notation-key">R L U D F B</span>
+            <p>右、左、上、下、前、后六个外层。正对该面看，顺时针转 90°。</p>
+          </div>
+          <div class="notation-item">
+            <span class="notation-key">R' &nbsp; U' &nbsp; F'</span>
+            <p>撇号表示逆时针 90°；例如 R' 是右层朝自己方向转。</p>
+          </div>
+          <div class="notation-item">
+            <span class="notation-key">R2 &nbsp; U2</span>
+            <p>数字 2 表示转 180°，顺时针和逆时针结果相同。</p>
+          </div>
+          <div class="notation-item">
+            <span class="notation-key">r &nbsp; f &nbsp; u</span>
+            <p>小写是双层转：外层连同相邻中层一起转，常见于 OLL / PLL。</p>
+          </div>
+          <div class="notation-item">
+            <span class="notation-key">M &nbsp; E &nbsp; S</span>
+            <p>中层转：M 跟 L 同向，E 跟 D 同向，S 跟 F 同向。</p>
+          </div>
+          <div class="notation-item">
+            <span class="notation-key">x &nbsp; y &nbsp; z</span>
+            <p>整体转体，分别照 R、U、F 的方向转动整个魔方，不改变相对位置。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block motion-block" aria-labelledby="motion-title">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">INTERACTIVE</div>
+            <h2 id="motion-title">让公式动起来</h2>
+          </div>
+          <p>选一条入门公式，看 3D 魔方逐层转动。先看懂方向，再记住字母。</p>
+        </div>
+
+        <div class="motion-shell">
+          <div class="motion-stage">
+            <div class="motion-stage-head">
+              <span class="motion-live"><i></i> LIVE 3D</span>
+              <span id="motion-status" role="status" aria-live="polite">准备就绪</span>
+            </div>
+            <canvas id="motion-canvas" width="1" height="1" role="img" aria-label="三阶魔方 3D 动画演示，可播放入门公式"></canvas>
+            <div class="motion-readout">
+              <span class="motion-readout-label">当前动作</span>
+              <strong id="motion-current">R</strong>
+              <span id="motion-current-note">右层 · 从右侧看，顺时针 90°</span>
+            </div>
+            <p class="motion-visually-hidden" id="motion-live" aria-live="polite">右手公式，下一步 R，右层 · 从右侧看，顺时针 90°</p>
+          </div>
+
+          <div class="motion-panel">
+            <div class="motion-tabs" id="motion-tabs" role="tablist" aria-label="选择演示公式"><button type="button" class="motion-tab is-active" data-demo="right-hand" aria-pressed="true">右手公式</button><button type="button" class="motion-tab" data-demo="left-hand" aria-pressed="false">左手公式</button><button type="button" class="motion-tab" data-demo="cross" aria-pressed="false">顶层十字</button><button type="button" class="motion-tab" data-demo="fish" aria-pressed="false">小鱼</button><button type="button" class="motion-tab" data-demo="single-r" aria-pressed="false">单步 R</button></div>
+            <form class="motion-custom" id="motion-custom" novalidate="">
+              <label class="motion-visually-hidden" for="motion-input">输入任意魔方公式</label>
+              <input id="motion-input" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="输入任意公式，如 (R U')(R U)">
+              <button type="submit" class="motion-custom-go" id="motion-custom-play">演示</button>
+            </form>
+            <p class="motion-custom-hint" id="motion-custom-hint" aria-live="polite">支持括号与中文标点，例如 (R U')(R U) / R U R' U2 / r M x。</p>
+
+            <div class="motion-demo-head">
+              <div>
+                <span class="motion-kicker">DEMO</span>
+                <h3 id="motion-demo-title">右手公式</h3>
+              </div>
+              <code id="motion-demo-alg">R U R' U'</code>
+            </div>
+            <p class="motion-note" id="motion-demo-note">层先法最常用的右手插入手法。先摆好对应局面，播放后会回到复原状态。</p>
+
+            <div class="motion-progress">
+              <span id="motion-count">0 / 4</span>
+              <div class="motion-track" aria-hidden="true"><i id="motion-bar" style="width: 0%;"></i></div>
+            </div>
+            <div class="motion-steps" id="motion-steps" aria-label="公式步骤"><span class="motion-step is-current">R</span><span class="motion-step ">U</span><span class="motion-step ">R'</span><span class="motion-step ">U'</span></div>
+            <p class="motion-tip"><b>方向提示</b> 所有转动都以“正对该面”为基准：顺时针就是钟表方向，带 <code>'</code> 则反向。</p>
+
+            <div class="motion-controls">
+              <button class="btn btn-primary motion-play" id="motion-play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><span>播放</span></button>
+              <button class="motion-control" id="motion-prev" type="button" disabled="">上一步</button>
+              <button class="motion-control" id="motion-next" type="button">下一步</button>
+              <button class="motion-control" id="motion-reset" type="button">重置</button>
+              <div class="motion-speed" id="motion-speed" aria-label="播放速度">
+                <button type="button" data-speed="0.75">0.75×</button>
+                <button type="button" class="is-active" data-speed="1">1×</button>
+                <button type="button" data-speed="1.5">1.5×</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block path-block" aria-labelledby="path-title">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">ROADMAP</div>
+            <h2 id="path-title">从 3 分钟到 30 秒</h2>
+          </div>
+          <p>不要求一次背完。按阶段推进，每一阶段都有明确的可交付目标。</p>
+        </div>
+        <ol class="path">
+          <li>
+            <span class="path-num">01</span>
+            <div><h3>层先法 · 复原</h3><p>用 10 条基础公式完成第一次完整复原，目标 2–3 分钟。</p></div>
+            <span class="path-time">第 1–2 周</span>
+          </li>
+          <li>
+            <span class="path-num">02</span>
+            <div><h3>F2L · 理解</h3><p>先理解“配对再插入”的 6 类情形，再逐步脱离公式表。</p></div>
+            <span class="path-time">第 3–6 周</span>
+          </li>
+          <li>
+            <span class="path-num">03</span>
+            <div><h3>OLL · 分形</h3><p>按点形、鱼形、T 形等家族分组记忆，先认形状再背公式。</p></div>
+            <span class="path-time">第 7–12 周</span>
+          </li>
+          <li>
+            <span class="path-num">04</span>
+            <div><h3>PLL · 条件反射</h3><p>用侧面同色条快速识别 21 种排列，目标稳定 sub-40。</p></div>
+            <span class="path-time">第 13 周起</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="note-band" aria-label="使用说明">
+        <div class="note-band-icon">◎</div>
+        <div>
+          <h2>每张图都是“执行公式前”的状态</h2>
+          <p>3×3 图解中，<b>黄面朝上、绿面朝前、红面朝右</b>。OLL / PLL 使用顶视图，四周色条表示侧面颜色；PLL 的金色箭头表示该块要去的方向。公式里的 <code>y</code> 表示整体转向，<code>M/E/S</code> 表示中层，<code>r/u/f</code> 表示双层。</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- ================= LIBRARY ================= -->
+    <section class="view" id="view-library" data-view="library" hidden="">
+      <div class="library-head">
+        <div class="breadcrumb"><a href="#/">概览</a><span>/</span><span id="crumb-current">三阶 · 入门层先法</span></div>
+        <div class="library-title-row">
+          <div>
+            <div class="eyebrow" id="lib-eyebrow">3×3 · BEGINNER</div>
+            <h1 id="lib-title">三阶 · 入门层先法</h1>
+            <p id="lib-desc"></p>
+          </div>
+          <div class="lib-progress" aria-label="本节学习进度">
+            <div class="ring" id="ring" style="--p: 0;"><span id="ring-label">0%</span></div>
+            <div><strong id="lib-learned">0 / 10</strong><span>本节已掌握</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-tabs" id="section-tabs" role="tablist" aria-label="公式分类"><button type="button" role="tab" data-section="beginner" aria-selected="false">
+        层先法 <small>10</small>
+      </button><button type="button" role="tab" data-section="f2l" aria-selected="false">
+        F2L <small>41</small>
+      </button><button type="button" role="tab" data-section="oll" aria-selected="false">
+        OLL <small>57</small>
+      </button><button type="button" role="tab" data-section="pll" aria-selected="false">
+        PLL <small>21</small>
+      </button><button type="button" role="tab" data-section="c2layer" aria-selected="false">
+        二阶 · 层先 <small>9</small>
+      </button><button type="button" role="tab" data-section="c2face" aria-selected="false">
+        二阶 · 面先 <small>12</small>
+      </button><button type="button" data-section="cheatsheet" role="tab" aria-selected="false">速查表 <small>150</small></button></div>
+
+      <div class="library-layout">
+        <div class="library-main">
+          <div class="toolbar">
+            <div class="chips" id="group-chips" role="group" aria-label="按情形筛选"></div>
+            <div class="toolbar-right">
+              <label class="switch">
+                <input type="checkbox" id="hide-learned">
+                <span></span>
+                <em>只看未学</em>
+              </label>
+              <label class="local-search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+                <input type="search" id="section-search" placeholder="在本节搜索…" autocomplete="off">
+              </label>
+            </div>
+          </div>
+          <div class="result-line"><span id="result-count">0 条公式</span><span id="active-filter"></span></div>
+          <div class="case-grid" id="case-grid"></div>
+          <div class="empty-state" id="empty-state" hidden="">
+            <strong>没有匹配的公式</strong>
+            <span>换一个关键词，或清除筛选条件。</span>
+            <button type="button" class="btn btn-ghost" id="clear-filters">清除筛选</button>
+          </div>
+        </div>
+
+        <aside class="rail">
+          <div class="rail-card progress-card">
+            <div class="rail-head"><span>学习进度</span><b id="rail-progress-pct">0%</b></div>
+            <div class="progress-track"><i id="rail-progress-bar" style="width:0%"></i></div>
+            <p class="rail-hint" id="rail-hint">勾选卡片右上角的 ✓，进度会保存在本机。</p>
+            <div class="rail-sections" id="rail-sections"><div class="rail-row"><span>层先法</span><span class="bar"><i style="width:0%"></i></span><b>0/10</b></div><div class="rail-row"><span>F2L</span><span class="bar"><i style="width:0%"></i></span><b>0/41</b></div><div class="rail-row"><span>OLL</span><span class="bar"><i style="width:0%"></i></span><b>0/57</b></div><div class="rail-row"><span>PLL</span><span class="bar"><i style="width:0%"></i></span><b>0/21</b></div><div class="rail-row"><span>二阶 · 层先</span><span class="bar"><i style="width:0%"></i></span><b>0/9</b></div><div class="rail-row"><span>二阶 · 面先</span><span class="bar"><i style="width:0%"></i></span><b>0/12</b></div></div>
+            <button class="text-btn" type="button" id="reset-progress">重置全部进度</button>
+          </div>
+          <div class="rail-card legend-card">
+            <div class="rail-head"><span>图例</span><b>HOW TO READ</b></div>
+            <ul class="legend">
+              <li><i class="sw y"></i>黄色 = 顶面 / 最后层</li>
+              <li><i class="sw w"></i>白色 = 底面 / 第一层</li>
+              <li><i class="sw b"></i>蓝色 = 前面</li>
+              <li><i class="sw r"></i>红色 = 右面</li>
+              <li><i class="sw g"></i>绿色 = 后面</li>
+              <li><i class="sw o"></i>橙色 = 左面</li>
+            </ul>
+            <p class="rail-hint">点击公式即复制；支持键盘 <kbd>J</kbd> / <kbd>K</kbd> 上下浏览。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CHEATSHEET ================= -->
+    <section class="view" id="view-cheatsheet" data-view="cheatsheet" hidden="">
+      <div class="library-head">
+        <div class="breadcrumb"><a href="#/">概览</a><span>/</span><span>公式速查</span></div>
+        <div class="library-title-row">
+          <div>
+            <div class="eyebrow">QUICK REFERENCE</div>
+            <h1>公式速查表</h1>
+            <p>全部 150 条公式的紧凑视图，适合打印或练习时快速对照。</p>
+          </div>
+          <button class="btn btn-ghost print-btn" type="button" onclick="window.print()">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-2"></path><path d="M6 14h12v7H6z"></path></svg>
+            打印 / 导出 PDF
+          </button>
+        </div>
+      </div>
+      <div class="sheet-tools">
+        <div class="chips" id="sheet-chips"></div>
+        <label class="local-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+          <input type="search" id="sheet-search" placeholder="搜索编号、名称或公式…" autocomplete="off">
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table class="sheet-table">
+          <thead><tr><th>分类</th><th>编号</th><th>名称</th><th>公式</th><th>步数</th></tr></thead>
+          <tbody id="sheet-body"></tbody>
+        </table>
+      </div>
+      <div class="empty-state" id="sheet-empty" hidden=""><strong>没有匹配的公式</strong><span>试试 OLL 27、T perm 或 R U R'。</span></div>
+    </section>
+
+    <!-- ================= TIMER ================= -->
+    <section class="view timer-view" id="view-timer" data-view="timer" hidden="">
+      <div class="timer-shell">
+        <header class="timer-header">
+          <div class="timer-header-copy">
+            <div class="eyebrow"><span class="dot"></span> TIMER · 3×3 SPEEDCUBING</div>
+            <h1>测速台</h1>
+            <p>随机打乱，按空格开始。再次按空格停止并记录；最近十次自动计算平均。</p>
+          </div>
+          <div class="timer-session" title="成绩仅保存在本机浏览器">
+            <span class="timer-session-dot"></span>
+            <span>本地会话</span>
+            <b id="timer-session-count">0</b>
+          </div>
+        </header>
+
+        <div class="timer-grid">
+          <section class="timer-visual-card" aria-labelledby="timer-scramble-label">
+            <div class="timer-card-head">
+              <span class="timer-kicker" id="timer-scramble-label">SCRAMBLE / 3×3</span>
+              <div class="timer-mini-actions">
+                <button type="button" class="timer-mini-btn" id="timer-new">换一个</button>
+                <button type="button" class="timer-mini-btn" id="timer-copy">复制</button>
+              </div>
+            </div>
+            <p class="timer-scramble" id="timer-scramble" aria-live="polite"></p>
+            <div class="timer-cube">
+              <canvas id="timer-canvas" aria-label="打乱后的三阶魔方三维模型"></canvas>
+              <span class="timer-cube-tag"><i></i> 打乱后状态</span>
+            </div>
+            <div class="timer-visual-foot">
+              <span id="timer-scramble-length">20 MOVES</span>
+              <span>空格开始 · 再按停止</span>
+            </div>
+          </section>
+
+          <section class="timer-console" aria-label="计时与成绩">
+            <div class="timer-clock-card" id="timer-clock-card">
+              <div class="timer-clock-meta">
+                <span id="timer-status">准备就绪</span>
+                <span class="timer-live"><i></i><span id="timer-live-label">READY</span></span>
+              </div>
+              <div class="timer-display" id="timer-display">0.00</div>
+              <p class="timer-caption" id="timer-caption">按空格开始计时</p>
+              <div class="timer-controls">
+                <button type="button" class="btn btn-primary timer-start" id="timer-start">开始计时</button>
+                <button type="button" class="btn btn-ghost timer-clear" id="timer-clear">清空成绩</button>
+              </div>
+            </div>
+
+            <div class="timer-stats">
+              <article>
+                <span>近 10 次平均</span>
+                <strong id="timer-ao10">—</strong>
+                <small id="timer-ao10-note">还差 10 次</small>
+              </article>
+              <article>
+                <span>最佳单次</span>
+                <strong id="timer-best">—</strong>
+                <small>本次会话</small>
+              </article>
+              <article>
+                <span>完成次数</span>
+                <strong id="timer-count">0</strong>
+                <small>每十次一组</small>
+              </article>
+            </div>
+
+            <div class="timer-history-card">
+              <div class="timer-card-head">
+                <span class="timer-kicker">HISTORY</span>
+                <span id="timer-history-meta">共 0 次</span>
+              </div>
+              <ol class="timer-history" id="timer-history"></ol>
+            </div>
+          </section>
+        </div>
+
+        <p class="timer-footnote">空格是唯一定时键：开始、停止都按它。成绩仅保存在本机浏览器。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="brand-mark small" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <div><strong>Cube Atlas</strong><span>把公式变成看得见的形状。</span></div>
+    </div>
+    <div class="footer-meta">
+      <span>150 条公式 · 全部通过 <code>scripts/validate.py</code> 校验</span>
+      <span>纯静态页面 · 无追踪 · 数据保存在本机</span>
+    </div>
+  </footer>
+
+  <!-- command palette -->
+  <div class="palette" id="palette" hidden="">
+    <div class="palette-backdrop" data-close-palette=""></div>
+    <div class="palette-panel" role="dialog" aria-modal="true" aria-labelledby="palette-title">
+      <div class="palette-input">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+        <input id="palette-query" type="search" placeholder="搜索公式、编号或中文名…" autocomplete="off" aria-label="全局搜索">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="palette-results" id="palette-results"></div>
+      <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>↵</kbd> 打开</span><span><kbd>Ctrl</kbd><kbd>K</kbd> 随时呼出</span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- per-formula 3D player -->
+  <div class="formula-modal" id="formula-modal" hidden="">
+    <div class="formula-backdrop" data-formula-close=""></div>
+    <section class="formula-dialog" role="dialog" aria-modal="true" aria-labelledby="formula-title">
+      <button class="formula-close" id="formula-close" type="button" data-formula-close="" aria-label="关闭公式演示">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <div class="formula-visual">
+        <div class="formula-visual-head"><span><i></i>FORMULA PLAYER</span><span id="formula-status" aria-live="polite">准备就绪</span></div>
+        <canvas id="formula-canvas" aria-label="公式三维转动演示" width="1" height="1"></canvas>
+        <div class="formula-readout">
+          <strong id="formula-current">R</strong>
+          <span id="formula-current-note">从右侧看，顺时针 90°</span>
+        </div>
+      </div>
+      <div class="formula-info">
+        <div class="formula-kicker" id="formula-code">OLL 27</div>
+        <h2 id="formula-title">公式演示</h2>
+        <p class="formula-desc" id="formula-desc">点击公式图片，在这里一步一步看清转动方向。</p>
+        <code class="formula-alg" id="formula-alg">R U R' U'</code>
+        <div class="formula-progress"><span id="formula-count">0 / 0</span><i id="formula-bar"></i></div>
+        <div class="formula-steps" id="formula-steps"></div>
+        <p class="formula-hint"><b>方向提示</b>所有转动都以正对该面为基准：顺时针就是钟表方向，带 <code>'</code> 则反向。</p>
+        <div class="formula-controls">
+          <button class="formula-control-btn primary" id="formula-play" type="button">播放</button>
+          <button class="formula-control-btn" id="formula-prev" type="button">上一步</button>
+          <button class="formula-control-btn" id="formula-next" type="button">下一步</button>
+          <button class="formula-control-btn" id="formula-reset" type="button">重置</button>
+          <div class="formula-speed" id="formula-speed" aria-label="播放速度">
+            <button type="button" data-formula-speed="0.75">0.75×</button>
+            <button type="button" data-formula-speed="1" class="is-active">1×</button>
+            <button type="button" data-formula-speed="1.5">1.5×</button>
+          </div>
+        </div>
+        <p class="formula-foot">从卡片图解对应的合法局面开始播放，完成后回到复原态（可能带整体转体）；空格播放，方向键逐步查看。</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/js/data.js?v=7"></script>
+  <script src="assets/js/app.js?v=5"></script>
+  <script src="assets/js/motion.js?v=16"></script>
+  <script src="assets/js/timer.js?v=4"></script>
+
+
+</body></html>

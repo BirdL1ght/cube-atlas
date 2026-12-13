@@ -1,0 +1,5 @@
+# 本地/测试产生的文件，不提交到 GitHub
+.edge-*/
+scripts/__pycache__/
+*.pyc
+*.log
